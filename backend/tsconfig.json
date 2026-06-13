@@ -7,10 +7,12 @@
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
-    "module": "nodenext",
-    "target": "esnext",
+    "module": "CommonJs",
+    "target": "ES2022",
+    "moduleResolution": "Node",
 
     "types": ["node"],
+
 
     // For nodejs:
     // "lib": ["esnext"],
@@ -39,14 +41,19 @@
 
     //"verbatimModuleSyntax": true,
     "isolatedModules": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
     // "noUncheckedSideEffectImports": true,
     // "moduleDetection": "force",
+    
     "skipLibCheck": true
   },
+
   "include": ["src/**/*.ts"],
   
   "exclude": [
     "node_modules",
-    "dist"
+    "dist",
+    "test"
   ]
 }
